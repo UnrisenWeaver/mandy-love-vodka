@@ -4,7 +4,7 @@
 
 *Français plus bas.*
 
-Mandy Love is a Mandy-only build of the [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod) alpha 2.0 by Sweet-Victory. All the hard work (the hooks that dress Lucia as another character, Swap places) is theirs; this build keeps only Mandy and starts with her on.
+Mandy Love is a Mandy-only build of the [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod) alpha 2.0, maintained by **DeathWeaver**. This build keeps only Mandy and starts with her on.
 
 ## Compatibility
 
@@ -103,6 +103,10 @@ The output `source\target\release\protagonist_swap.dll` is `mod\winmm.dll` and `
 
 GPL-3.0-or-later (see `LICENSE`), like the mod it comes from. The complete source is in `source\`.
 
+**Author and sole current contributor:** DeathWeaver.
+
+Third-party source attributions:
+
 - **Protagonist Swap Mod** by [Sweet-Victory](https://github.com/Sweet-Victory/protagonist-swap-mod): everything this mod does.
 - Its hook mechanism is ported from Darner (`callhook`, by TrustNo1 and Darner's contributors).
 - Model keys from Menyoo DX12 3.1.0's names.json (MIT).
@@ -115,7 +119,7 @@ GPL-3.0-or-later (see `LICENSE`), like the mod it comes from. The complete sourc
 
 **Joue tout le jeu avec Mandy à la place de Lucia** : en jeu, en mission et dans les cinématiques. Un seul fichier, pas de menu, rien à régler.
 
-C'est une version « Mandy seule » du [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod) alpha 2.0 de Sweet-Victory. Tout le gros du travail est le leur ; cette version ne garde que Mandy et l'active d'office.
+C'est une version « Mandy seule » du [Protagonist Swap Mod](https://github.com/Sweet-Victory/protagonist-swap-mod) alpha 2.0, maintenue par **DeathWeaver**. Cette version ne garde que Mandy et l'active d'office.
 
 ### Compatibilité
 
@@ -144,4 +148,4 @@ L'installation de Mandy dans VODKA a été vérifiée, mais son fonctionnement e
 
 **Un problème ?** Envoie `protagonist-swap.log`.
 
-**Crédits** : Sweet-Victory (Protagonist Swap Mod), **KLVS et Z-ROX** (tables d'objets, GPL-3.0, voir `source\NOTICE-Z-ROX.md`), [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) (GPL-3.0), Darner (`callhook`), Menyoo (names.json).
+**Auteur et seul contributeur actuel** : DeathWeaver. **Attributions tierces** : Sweet-Victory (Protagonist Swap Mod), **KLVS et Z-ROX** (tables d'objets, GPL-3.0, voir `source\NOTICE-Z-ROX.md`), [Modmee Character Editor](https://github.com/Modmee/modmee-character-editor) (GPL-3.0), Darner (`callhook`), Menyoo (names.json).

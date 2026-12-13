@@ -3,5 +3,9 @@
 fn main() {
     let def = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("winmm.def");
     println!("cargo:rerun-if-changed={}", def.display());
-    println!("cargo:rustc-cdylib-link-arg=/DEF:{}", def.display());
+    if std::env::var("CARGO_CFG_TARGET_ENV").as_deref() == Ok("gnu") {
+        println!("cargo:rustc-cdylib-link-arg=-Wl,--export-all-symbols");
+    } else {
+        println!("cargo:rustc-cdylib-link-arg=/DEF:{}", def.display());
+    }
 }

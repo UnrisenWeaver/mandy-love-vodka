@@ -4,6 +4,7 @@ version = "0.8.0"
 edition = "2021"
 description = "Mandy Love: play as Mandy in place of Lucia (standalone DLL)"
 license = "GPL-3.0-or-later"
+authors = ["DeathWeaver"]
 publish = false
 
 [lib]

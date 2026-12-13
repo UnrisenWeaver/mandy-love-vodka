@@ -115,7 +115,7 @@ pub unsafe extern "C" fn vise_plugin_init(_host: *const c_void, info: *mut ViseP
         abi_minor: 1,
         name: view("mandy-love"),
         version: view(VERSION),
-        author: view("Cosatal, from Sweet-Victory's Protagonist Swap Mod"),
+        author: view("DeathWeaver"),
     };
     log("loaded by VISE as a plugin");
     0 // VISE_OK

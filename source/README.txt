@@ -1,4 +1,4 @@
-Source of Mandy Love, a Mandy-only build of the Protagonist Swap Mod alpha 2.0 (https://github.com/Sweet-Victory/protagonist-swap-mod).
+Source of Mandy Love, a Mandy-only build maintained by DeathWeaver and based on the Protagonist Swap Mod alpha 2.0 (https://github.com/Sweet-Victory/protagonist-swap-mod).
 Build: cargo build --release (Rust, windows-sys 0.61.2 only). The output target\release\protagonist_swap.dll is the mod: mandy-love.asi in VODKA's mods folder or VISE's plugins folder, winmm.dll beside larp.exe, or mandy-love.dll in Darner's mods folder.
 Changed from upstream (2026-12-08): the roster holds Mandy alone (src\roster.rs), Lucia starts as Mandy and "swap places" starts on (src\settings.rs), and the F5 menu is removed (src\ui.rs, src\iat.rs deleted; src\lib.rs, src\wears.rs).
 GPL-3.0-or-later.
